@@ -1,4 +1,3 @@
-
 name: Deploy to GitHub Pages
 on:
   push:
@@ -20,7 +19,7 @@ jobs:
         with:
           node-version: 20
       - run: npm install --legacy-peer-deps
-      - run: npm run build -- --base=/${{ github.event.repository.name }}/
+      - run: npm run build -- --base=/
         env:
           VITE_SUPABASE_URL: https://aahjoiuglvenbiahvjjh.supabase.co
           VITE_SUPABASE_ANON_KEY: sb_publishable_e1nPoogS-N9qXdQHtjssQg_IUH1XaNX
